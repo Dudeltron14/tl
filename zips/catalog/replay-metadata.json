@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T13:07:39.957381Z",
+  "generated_at": "2026-11-28T21:45:54.186141Z",
   "since_year": 2024,
   "scope": "Public catalog metadata only; no embed or media URLs.",
   "sources": {
@@ -25,41 +25,69 @@
   "source_health": {
     "NontonX": {
       "status": "ok",
-      "checked_at": "2026-11-28T13:07:39.957381Z",
+      "checked_at": "2026-11-28T21:45:54.186141Z",
       "records": 129
     },
     "FullRaces": {
       "status": "stale",
-      "checked_at": "2026-11-28T13:07:39.957381Z",
+      "checked_at": "2026-11-28T21:45:54.186141Z",
       "records": 670
     },
     "OvertakeFans": {
       "status": "ok",
-      "checked_at": "2026-11-28T13:07:39.957381Z",
+      "checked_at": "2026-11-28T21:45:54.186141Z",
       "records": 1036
     },
     "Jolpica F1": {
       "status": "ok",
-      "checked_at": "2026-11-28T13:07:39.957381Z",
-      "records": 8
+      "checked_at": "2026-11-28T21:45:54.186141Z",
+      "records": 6
     },
     "NontonX Live": {
       "status": "ok",
-      "checked_at": "2026-11-28T13:07:39.957381Z",
+      "checked_at": "2026-11-28T21:45:54.186141Z",
       "records": 3
     },
     "Aces Live": {
       "status": "stale",
-      "checked_at": "2026-11-28T13:07:39.957381Z",
+      "checked_at": "2026-11-28T21:45:54.186141Z",
       "records": 0
     },
     "PitSport Live": {
       "status": "stale",
-      "checked_at": "2026-11-28T13:07:39.957381Z",
+      "checked_at": "2026-11-28T21:45:54.186141Z",
       "records": 0
     }
   },
   "items": [
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Qatar Grand Prix 2026 - Qualifying",
+      "event_year": 2026,
+      "event_date": "2026-11-29",
+      "event_date_label": "27 NOV - 29 NOV 2026",
+      "last_modified": "",
+      "available": true,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/be9a1defd357f29e3a213d691194cf2c.jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-qatar-grand-prix-formula-1-qualifying",
+      "state": "replay_available",
+      "health": "indexed"
+    },
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Qatar Grand Prix 2026 - Practice 3",
+      "event_year": 2026,
+      "event_date": "2026-11-29",
+      "event_date_label": "27 NOV - 29 NOV 2026",
+      "last_modified": "",
+      "available": true,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/be9a1defd357f29e3a213d691194cf2c.jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-qatar-grand-prix-formula-1-practice-3",
+      "state": "replay_available",
+      "health": "indexed"
+    },
     {
       "provider": "OvertakeFans",
       "series": "Formula 1",
@@ -6580,20 +6608,6 @@
     {
       "provider": "OvertakeFans",
       "series": "Formula 1",
-      "title": "Qatar Grand Prix 2026 - Qualifying",
-      "event_year": 2026,
-      "event_date": "2026-11-29",
-      "event_date_label": "27 NOV - 29 NOV 2026",
-      "last_modified": "",
-      "available": false,
-      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/be9a1defd357f29e3a213d691194cf2c.jpg",
-      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-qatar-grand-prix-formula-1-qualifying",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "OvertakeFans",
-      "series": "Formula 1",
       "title": "Qatar Grand Prix 2026 - Pre-Race Show",
       "event_year": 2026,
       "event_date": "2026-11-29",
@@ -6616,20 +6630,6 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/be9a1defd357f29e3a213d691194cf2c.jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-qatar-grand-prix-pre-qualifying-show",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "OvertakeFans",
-      "series": "Formula 1",
-      "title": "Qatar Grand Prix 2026 - Practice 3",
-      "event_year": 2026,
-      "event_date": "2026-11-29",
-      "event_date_label": "27 NOV - 29 NOV 2026",
-      "last_modified": "",
-      "available": false,
-      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/be9a1defd357f29e3a213d691194cf2c.jpg",
-      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-qatar-grand-prix-formula-1-practice-3",
       "state": "scheduled",
       "health": "indexed"
     },
@@ -6742,34 +6742,6 @@
       "last_modified": "",
       "available": false,
       "page_url": "https://api.jolpi.ca/ergast/f1/2026/22/#race",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "Jolpica F1",
-      "series": "Formula 1",
-      "title": "Qatar Grand Prix - Qualifying",
-      "event_year": 2026,
-      "event_date": "2026-11-28",
-      "event_time": "2026-11-28T18:00:00Z",
-      "event_date_label": "28 Nov 2026 18:00 UTC",
-      "last_modified": "",
-      "available": false,
-      "page_url": "https://api.jolpi.ca/ergast/f1/2026/22/#qualifying",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "Jolpica F1",
-      "series": "Formula 1",
-      "title": "Qatar Grand Prix - Practice 3",
-      "event_year": 2026,
-      "event_date": "2026-11-28",
-      "event_time": "2026-11-28T14:30:00Z",
-      "event_date_label": "28 Nov 2026 14:30 UTC",
-      "last_modified": "",
-      "available": false,
-      "page_url": "https://api.jolpi.ca/ergast/f1/2026/22/#practice-3",
       "state": "scheduled",
       "health": "indexed"
     },
