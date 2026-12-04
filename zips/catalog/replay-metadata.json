@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T06:51:13.136137Z",
+  "generated_at": "2026-12-04T17:03:29.513189Z",
   "since_year": 2024,
   "scope": "Public catalog metadata only; no embed or media URLs.",
   "sources": {
@@ -25,41 +25,69 @@
   "source_health": {
     "NontonX": {
       "status": "ok",
-      "checked_at": "2026-12-04T06:51:13.136137Z",
+      "checked_at": "2026-12-04T17:03:29.513189Z",
       "records": 131
     },
     "FullRaces": {
       "status": "stale",
-      "checked_at": "2026-12-04T06:51:13.136137Z",
+      "checked_at": "2026-12-04T17:03:29.513189Z",
       "records": 670
     },
     "OvertakeFans": {
       "status": "ok",
-      "checked_at": "2026-12-04T06:51:13.136137Z",
+      "checked_at": "2026-12-04T17:03:29.513189Z",
       "records": 1038
     },
     "Jolpica F1": {
       "status": "ok",
-      "checked_at": "2026-12-04T06:51:13.136137Z",
-      "records": 5
+      "checked_at": "2026-12-04T17:03:29.513189Z",
+      "records": 3
     },
     "NontonX Live": {
       "status": "ok",
-      "checked_at": "2026-12-04T06:51:13.136137Z",
+      "checked_at": "2026-12-04T17:03:29.513189Z",
       "records": 3
     },
     "Aces Live": {
       "status": "stale",
-      "checked_at": "2026-12-04T06:51:13.136137Z",
+      "checked_at": "2026-12-04T17:03:29.513189Z",
       "records": 0
     },
     "PitSport Live": {
       "status": "stale",
-      "checked_at": "2026-12-04T06:51:13.136137Z",
+      "checked_at": "2026-12-04T17:03:29.513189Z",
       "records": 0
     }
   },
   "items": [
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Abu Dhabi Grand Prix 2026 - Practice 2",
+      "event_year": 2026,
+      "event_date": "2026-12-06",
+      "event_date_label": "4 DEC - 6 DEC 2026",
+      "last_modified": "",
+      "available": true,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-formula-1-practice-2",
+      "state": "replay_available",
+      "health": "indexed"
+    },
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Abu Dhabi Grand Prix 2026 - Practice 1",
+      "event_year": 2026,
+      "event_date": "2026-12-06",
+      "event_date_label": "4 DEC - 6 DEC 2026",
+      "last_modified": "",
+      "available": true,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-formula-1-practice-1",
+      "state": "replay_available",
+      "health": "indexed"
+    },
     {
       "provider": "NontonX Live",
       "series": "WorldSBK",
@@ -2353,20 +2381,6 @@
       "available": true,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(14).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-hungarian-grand-prix-formula-1-practice-2",
-      "state": "replay_available",
-      "health": "indexed"
-    },
-    {
-      "provider": "OvertakeFans",
-      "series": "Formula 1",
-      "title": "Hungarian Grand Prix 2026 - Practice 1",
-      "event_year": 2026,
-      "event_date": "2026-07-26",
-      "event_date_label": "24 JUL - 26 JUL 2026",
-      "last_modified": "",
-      "available": true,
-      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(14).jpg",
-      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-hungarian-grand-prix-formula-1-practice-1",
       "state": "replay_available",
       "health": "indexed"
     },
@@ -6700,34 +6714,6 @@
     {
       "provider": "OvertakeFans",
       "series": "Formula 1",
-      "title": "Abu Dhabi Grand Prix 2026 - Practice 2",
-      "event_year": 2026,
-      "event_date": "2026-12-06",
-      "event_date_label": "4 DEC - 6 DEC 2026",
-      "last_modified": "",
-      "available": false,
-      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
-      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-formula-1-practice-2",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "OvertakeFans",
-      "series": "Formula 1",
-      "title": "Abu Dhabi Grand Prix 2026 - Practice 1",
-      "event_year": 2026,
-      "event_date": "2026-12-06",
-      "event_date_label": "4 DEC - 6 DEC 2026",
-      "last_modified": "",
-      "available": false,
-      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
-      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-formula-1-practice-1",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "OvertakeFans",
-      "series": "Formula 1",
       "title": "Abu Dhabi Grand Prix 2026 - Post-Race Show",
       "event_year": 2026,
       "event_date": "2026-12-06",
@@ -6792,34 +6778,6 @@
       "last_modified": "",
       "available": false,
       "page_url": "https://api.jolpi.ca/ergast/f1/2026/23/#practice-3",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "Jolpica F1",
-      "series": "Formula 1",
-      "title": "Abu Dhabi Grand Prix - Practice 2",
-      "event_year": 2026,
-      "event_date": "2026-12-04",
-      "event_time": "2026-12-04T13:00:00Z",
-      "event_date_label": "04 Dec 2026 13:00 UTC",
-      "last_modified": "",
-      "available": false,
-      "page_url": "https://api.jolpi.ca/ergast/f1/2026/23/#practice-2",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "Jolpica F1",
-      "series": "Formula 1",
-      "title": "Abu Dhabi Grand Prix - Practice 1",
-      "event_year": 2026,
-      "event_date": "2026-12-04",
-      "event_time": "2026-12-04T09:30:00Z",
-      "event_date_label": "04 Dec 2026 09:30 UTC",
-      "last_modified": "",
-      "available": false,
-      "page_url": "https://api.jolpi.ca/ergast/f1/2026/23/#practice-1",
       "state": "scheduled",
       "health": "indexed"
     },
@@ -7338,6 +7296,20 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(14).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-hungarian-grand-prix-pre-race-show",
+      "state": "unavailable",
+      "health": "indexed"
+    },
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Hungarian Grand Prix 2026 - Practice 1",
+      "event_year": 2026,
+      "event_date": "2026-07-26",
+      "event_date_label": "24 JUL - 26 JUL 2026",
+      "last_modified": "",
+      "available": false,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(14).jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-hungarian-grand-prix-formula-1-practice-1",
       "state": "unavailable",
       "health": "indexed"
     },
