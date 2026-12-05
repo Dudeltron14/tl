@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:01:20.437192Z",
+  "generated_at": "2026-12-05T10:50:05.020637Z",
   "since_year": 2024,
   "scope": "Public catalog metadata only; no embed or media URLs.",
   "sources": {
@@ -25,37 +25,37 @@
   "source_health": {
     "NontonX": {
       "status": "ok",
-      "checked_at": "2026-12-05T01:01:20.437192Z",
+      "checked_at": "2026-12-05T10:50:05.020637Z",
       "records": 131
     },
     "FullRaces": {
       "status": "stale",
-      "checked_at": "2026-12-05T01:01:20.437192Z",
+      "checked_at": "2026-12-05T10:50:05.020637Z",
       "records": 670
     },
     "OvertakeFans": {
       "status": "ok",
-      "checked_at": "2026-12-05T01:01:20.437192Z",
+      "checked_at": "2026-12-05T10:50:05.020637Z",
       "records": 1040
     },
     "Jolpica F1": {
       "status": "ok",
-      "checked_at": "2026-12-05T01:01:20.437192Z",
-      "records": 3
+      "checked_at": "2026-12-05T10:50:05.020637Z",
+      "records": 2
     },
     "NontonX Live": {
       "status": "ok",
-      "checked_at": "2026-12-05T01:01:20.437192Z",
+      "checked_at": "2026-12-05T10:50:05.020637Z",
       "records": 3
     },
     "Aces Live": {
       "status": "stale",
-      "checked_at": "2026-12-05T01:01:20.437192Z",
+      "checked_at": "2026-12-05T10:50:05.020637Z",
       "records": 0
     },
     "PitSport Live": {
       "status": "stale",
-      "checked_at": "2026-12-05T01:01:20.437192Z",
+      "checked_at": "2026-12-05T10:50:05.020637Z",
       "records": 0
     }
   },
@@ -6792,20 +6792,6 @@
       "last_modified": "",
       "available": false,
       "page_url": "https://api.jolpi.ca/ergast/f1/2026/23/#qualifying",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "Jolpica F1",
-      "series": "Formula 1",
-      "title": "Abu Dhabi Grand Prix - Practice 3",
-      "event_year": 2026,
-      "event_date": "2026-12-05",
-      "event_time": "2026-12-05T10:30:00Z",
-      "event_date_label": "05 Dec 2026 10:30 UTC",
-      "last_modified": "",
-      "available": false,
-      "page_url": "https://api.jolpi.ca/ergast/f1/2026/23/#practice-3",
       "state": "scheduled",
       "health": "indexed"
     },
