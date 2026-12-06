@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T03:16:56.533792Z",
+  "generated_at": "2026-12-06T13:36:31.860917Z",
   "since_year": 2024,
   "scope": "Public catalog metadata only; no embed or media URLs.",
   "sources": {
@@ -25,37 +25,37 @@
   "source_health": {
     "NontonX": {
       "status": "ok",
-      "checked_at": "2026-12-06T03:16:56.533792Z",
+      "checked_at": "2026-12-06T13:36:31.860917Z",
       "records": 131
     },
     "FullRaces": {
       "status": "stale",
-      "checked_at": "2026-12-06T03:16:56.533792Z",
+      "checked_at": "2026-12-06T13:36:31.860917Z",
       "records": 670
     },
     "OvertakeFans": {
       "status": "ok",
-      "checked_at": "2026-12-06T03:16:56.533792Z",
+      "checked_at": "2026-12-06T13:36:31.860917Z",
       "records": 1043
     },
     "Jolpica F1": {
       "status": "ok",
-      "checked_at": "2026-12-06T03:16:56.533792Z",
-      "records": 1
+      "checked_at": "2026-12-06T13:36:31.860917Z",
+      "records": 0
     },
     "NontonX Live": {
       "status": "ok",
-      "checked_at": "2026-12-06T03:16:56.533792Z",
+      "checked_at": "2026-12-06T13:36:31.860917Z",
       "records": 3
     },
     "Aces Live": {
       "status": "stale",
-      "checked_at": "2026-12-06T03:16:56.533792Z",
+      "checked_at": "2026-12-06T13:36:31.860917Z",
       "records": 0
     },
     "PitSport Live": {
       "status": "stale",
-      "checked_at": "2026-12-06T03:16:56.533792Z",
+      "checked_at": "2026-12-06T13:36:31.860917Z",
       "records": 0
     }
   },
@@ -6806,20 +6806,6 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-united-arab-emirates-grand-prix-post-qualifying-show",
-      "state": "scheduled",
-      "health": "indexed"
-    },
-    {
-      "provider": "Jolpica F1",
-      "series": "Formula 1",
-      "title": "Abu Dhabi Grand Prix - Race",
-      "event_year": 2026,
-      "event_date": "2026-12-06",
-      "event_time": "2026-12-06T13:00:00Z",
-      "event_date_label": "06 Dec 2026 13:00 UTC",
-      "last_modified": "",
-      "available": false,
-      "page_url": "https://api.jolpi.ca/ergast/f1/2026/23/#race",
       "state": "scheduled",
       "health": "indexed"
     },
