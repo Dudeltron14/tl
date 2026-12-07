@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T21:55:07.099307Z",
+  "generated_at": "2026-12-07T03:33:30.100234Z",
   "since_year": 2024,
   "scope": "Public catalog metadata only; no embed or media URLs.",
   "sources": {
@@ -25,37 +25,37 @@
   "source_health": {
     "NontonX": {
       "status": "ok",
-      "checked_at": "2026-12-06T21:55:07.099307Z",
+      "checked_at": "2026-12-07T03:33:30.100234Z",
       "records": 131
     },
     "FullRaces": {
       "status": "stale",
-      "checked_at": "2026-12-06T21:55:07.099307Z",
+      "checked_at": "2026-12-07T03:33:30.100234Z",
       "records": 670
     },
     "OvertakeFans": {
       "status": "ok",
-      "checked_at": "2026-12-06T21:55:07.099307Z",
-      "records": 1043
+      "checked_at": "2026-12-07T03:33:30.100234Z",
+      "records": 1046
     },
     "Jolpica F1": {
       "status": "ok",
-      "checked_at": "2026-12-06T21:55:07.099307Z",
+      "checked_at": "2026-12-07T03:33:30.100234Z",
       "records": 0
     },
     "NontonX Live": {
       "status": "ok",
-      "checked_at": "2026-12-06T21:55:07.099307Z",
+      "checked_at": "2026-12-07T03:33:30.100234Z",
       "records": 3
     },
     "Aces Live": {
       "status": "stale",
-      "checked_at": "2026-12-06T21:55:07.099307Z",
+      "checked_at": "2026-12-07T03:33:30.100234Z",
       "records": 0
     },
     "PitSport Live": {
       "status": "stale",
-      "checked_at": "2026-12-06T21:55:07.099307Z",
+      "checked_at": "2026-12-07T03:33:30.100234Z",
       "records": 0
     }
   },
@@ -65,7 +65,7 @@
       "series": "WorldSBK",
       "title": "WorldSBK Live",
       "event_year": 2026,
-      "event_date": "2026-12-06",
+      "event_date": "2026-12-07",
       "event_date_label": "Live channel; event availability varies",
       "last_modified": "",
       "state": "live",
@@ -76,7 +76,7 @@
       "series": "MotoGP",
       "title": "MotoGP Live",
       "event_year": 2026,
-      "event_date": "2026-12-06",
+      "event_date": "2026-12-07",
       "event_date_label": "Live channel; event availability varies",
       "last_modified": "",
       "state": "live",
@@ -87,11 +87,25 @@
       "series": "Formula 1",
       "title": "Formula 1 Live",
       "event_year": 2026,
-      "event_date": "2026-12-06",
+      "event_date": "2026-12-07",
       "event_date_label": "Live channel; event availability varies",
       "last_modified": "",
       "state": "live",
       "page_url": "https://esp32.nontonx.com/formulaplayer1"
+    },
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Abu Dhabi Grand Prix 2026 - Teds Race Notebook",
+      "event_year": 2026,
+      "event_date": "2026-12-06",
+      "event_date_label": "4 DEC - 6 DEC 2026",
+      "last_modified": "",
+      "available": true,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-2026-teds-race-notebook",
+      "state": "replay_available",
+      "health": "indexed"
     },
     {
       "provider": "OvertakeFans",
@@ -132,6 +146,20 @@
       "available": true,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-formula-1-qualifying",
+      "state": "replay_available",
+      "health": "indexed"
+    },
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Abu Dhabi Grand Prix 2026 - Pre-Race Buildup",
+      "event_year": 2026,
+      "event_date": "2026-12-06",
+      "event_date_label": "4 DEC - 6 DEC 2026",
+      "last_modified": "",
+      "available": true,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-2026-pre-race-buildup",
       "state": "replay_available",
       "health": "indexed"
     },
@@ -188,6 +216,20 @@
       "available": true,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-formula-1-practice-1",
+      "state": "replay_available",
+      "health": "indexed"
+    },
+    {
+      "provider": "OvertakeFans",
+      "series": "Formula 1",
+      "title": "Abu Dhabi Grand Prix 2026 - Post-Race Analysis",
+      "event_year": 2026,
+      "event_date": "2026-12-06",
+      "event_date_label": "4 DEC - 6 DEC 2026",
+      "last_modified": "",
+      "available": true,
+      "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
+      "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-2026-post-race-analysis",
       "state": "replay_available",
       "health": "indexed"
     },
@@ -6750,7 +6792,7 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-abu-dhabi-grand-prix-weekend-warm-up",
-      "state": "scheduled",
+      "state": "unavailable",
       "health": "indexed"
     },
     {
@@ -6764,7 +6806,7 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-united-arab-emirates-grand-prix-pre-race-show",
-      "state": "scheduled",
+      "state": "unavailable",
       "health": "indexed"
     },
     {
@@ -6778,7 +6820,7 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-united-arab-emirates-grand-prix-pre-qualifying-show",
-      "state": "scheduled",
+      "state": "unavailable",
       "health": "indexed"
     },
     {
@@ -6792,7 +6834,7 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-united-arab-emirates-grand-prix-post-race-show",
-      "state": "scheduled",
+      "state": "unavailable",
       "health": "indexed"
     },
     {
@@ -6806,7 +6848,7 @@
       "available": false,
       "thumbnail": "https://overtakefans.com/f1-race-archive/data/img/image(23).jpg",
       "page_url": "https://overtakefans.com/f1-race-archive/watch/index.php?race=2026-united-arab-emirates-grand-prix-post-qualifying-show",
-      "state": "scheduled",
+      "state": "unavailable",
       "health": "indexed"
     },
     {
