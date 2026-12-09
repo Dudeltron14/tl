@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T04:49:50.282541Z",
+  "generated_at": "2026-12-09T21:12:52.108851Z",
   "since_year": 2024,
   "scope": "Public catalog metadata only; no embed or media URLs.",
   "sources": {
@@ -25,37 +25,37 @@
   "source_health": {
     "NontonX": {
       "status": "ok",
-      "checked_at": "2026-12-09T04:49:50.282541Z",
+      "checked_at": "2026-12-09T21:12:52.108851Z",
       "records": 131
     },
     "FullRaces": {
       "status": "stale",
-      "checked_at": "2026-12-09T04:49:50.282541Z",
+      "checked_at": "2026-12-09T21:12:52.108851Z",
       "records": 670
     },
     "OvertakeFans": {
       "status": "ok",
-      "checked_at": "2026-12-09T04:49:50.282541Z",
+      "checked_at": "2026-12-09T21:12:52.108851Z",
       "records": 1046
     },
     "Jolpica F1": {
       "status": "ok",
-      "checked_at": "2026-12-09T04:49:50.282541Z",
+      "checked_at": "2026-12-09T21:12:52.108851Z",
       "records": 0
     },
     "NontonX Live": {
       "status": "ok",
-      "checked_at": "2026-12-09T04:49:50.282541Z",
+      "checked_at": "2026-12-09T21:12:52.108851Z",
       "records": 3
     },
     "Aces Live": {
       "status": "stale",
-      "checked_at": "2026-12-09T04:49:50.282541Z",
+      "checked_at": "2026-12-09T21:12:52.108851Z",
       "records": 0
     },
     "PitSport Live": {
       "status": "stale",
-      "checked_at": "2026-12-09T04:49:50.282541Z",
+      "checked_at": "2026-12-09T21:12:52.108851Z",
       "records": 0
     }
   },
